@@ -1,0 +1,12 @@
+langchain 
+langchain-community 
+langchain-chroma 
+sentence-transformers 
+pypdf 
+chromadb
+langchain-core 
+langchain-ollama
+
+
+
+""""puede ser tmb pip freeze > requirements.txt para generar el archivo con las versiones exactas de cada paquete instalado en el entorno virtual"""
